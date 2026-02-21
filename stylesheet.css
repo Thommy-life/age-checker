@@ -1,0 +1,65 @@
+body {
+	font-family: 'Arial', sans-serif;
+	background: linear-gradient(135deg, #6a11cb 0%, #2575fc 100%);
+
+}
+
+.container {
+	border-radius: 20px;
+	box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+	max-width: 400px;
+}
+
+h1 {
+	font-size: 3em;
+	text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.5);
+	margin-bottom: 15px;
+}
+
+p {
+	font-size: 1.2em;
+	margin: 10px 0;
+	opacity: 0.9;
+}
+
+button#checkButton {
+	background: linear-gradient(135deg, #00c853 0%, #b2ff59 100%);
+	border: none;
+	padding: 15px 40px;
+	font-size: 1.2em;
+	font-weight: bold;
+	cursor: pointer;
+	border-radius: 50px;
+	box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+	transition: all 0.3s ease;
+	margin: 20px 0;
+}
+
+button#checkButton:hover {
+	background: linear-gradient(135deg, #00b04f 0%, #a1e94e 100%);
+	transform: scale(1.05);
+	box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+}
+
+p#result {
+	font-size: 1.6em;
+	font-weight: bold;
+	background: rgba(255, 255, 255, 0.15);
+	padding: 15px 30px;
+	border-radius: 15px;
+	margin-top: 20px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+	animation: fadeIn 0.6s ease-in-out;
+}
+
+@keyframes fadeIn {
+	from {
+		opacity: 0;
+		transform: translateY(10px);
+	}
+
+	to {
+		opacity: 1;
+		transform: translateY(0);
+	}
+}

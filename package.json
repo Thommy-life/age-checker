@@ -1,0 +1,11 @@
+{
+  "name": "tp-calc",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "live-server --port=5500 --host=127.0.0.1 --open=tip.html"
+  },
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  }
+}
